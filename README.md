@@ -1,10 +1,14 @@
-# SheetCalc - Binary Releases
-This repository contains official binary releases of SheetCalc only.
-## Download
-Visit the [Releases](https://github.com/gazolineketon/Sheet_Calc_Releases/releases) page to download the latest version.
-## Automatic Updates
-SheetCalc includes automatic update functionality. New versions will be detected and installed automatically.
-## Support
-For issues, feature requests, or documentation, please contact support.
+# SheetCalc - إصدارات
+يحتوي هذا المستودع على الإصدارات الرسمية لبرنامج SheetCalc فقط.
+
+# التنزيل
+تفضل بزيارة صفحة [الإصدارات](https://github.com/gazolineketon/Sheet_Calc_Releases/releases) لتنزيل أحدث إصدار.
+
+# التحديثات التلقائية
+يتضمن برنامج SheetCalc خاصية التحديث التلقائي. سيتم اكتشاف الإصدارات الجديدة وتثبيتها تلقائيًا.
+
+# الدعم
+للاستفسارات أو طلبات الميزات أو للحصول على الوثائق، يرجى التواصل مع فريق الدعم.
+
 ---
-**Copyright © 2026 Nassar.AI. All rights reserved.**
+**جميع الحقوق محفوظة © 2026 Nassar.AI.**
